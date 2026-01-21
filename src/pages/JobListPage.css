@@ -1,0 +1,150 @@
+.page {
+  background: #f5f7fb;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: clamp(22px, 4vw, 32px);
+}
+
+.header p {
+  font-size: clamp(14px, 2.5vw, 16px);
+  color: #555;
+}
+
+#header-img {
+  display: block;      
+  margin: 0 auto 8px;    
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.controls-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 14px;
+  max-width: 1200px;
+  margin: 0 auto 30px;
+}
+
+.controls {
+  flex: 1;
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.controls input,
+.controls select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.clear-btn {
+  grid-column: span 3;
+  background: #e53935;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.applied-btn {
+  align-self: center;
+  position: relative;
+  padding: 12px 18px;
+  background: black;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.applied-btn:hover{
+  box-shadow:0px 8px 10px #666;
+  transform: translateY(-2px);
+}
+
+.badge-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #e53935;
+  color: white;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.job-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.pagination button {
+  padding: 8px 12px;
+  border-radius: 99px;
+  border: 1px solid #ccc;
+  background: white;
+}
+.pagination button:hover{
+  background-color: #555;
+  color: white;
+  box-shadow:0px 8px 10px #666;
+  transform: translateY(-2px);
+}
+ .pagination button:disabled{
+  cursor: not-allowed;
+ }
+.pagination .active {
+  background:black;
+  color: white;
+}
+.pagination .active:hover{
+  background-color: black;
+  color:white;
+}
+
+@media (max-width: 768px) {
+  .controls-wrapper {
+    flex-direction: column;
+  }
+
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .clear-btn {
+    grid-column: span 1;
+  }
+
+  .applied-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
