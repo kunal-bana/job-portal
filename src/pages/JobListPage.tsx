@@ -52,9 +52,8 @@ const JobListPage = () => {
       <header className="header">
         <img id="header-img" src="/ET1.png"></img>
         <h1>Euphoric Job Portal</h1>
-        <p>Find your dream job today</p>
       </header>
-
+      <div><p className="para">Find your dream job today</p></div>
       <div className="controls-wrapper">
         <div className="controls">
           <input
